@@ -1,0 +1,852 @@
+[
+  {
+    "anomaly_id": "ANOM-DUP-000001",
+    "anomaly_type": "DUPLICATE_SETTLEMENT",
+    "severity": "CRITICAL",
+    "transaction_id": "TXN-000029",
+    "settlement_id": "SETL-000286",
+    "description": "Duplicate settlement: transaction TXN-000029 settled 2 times",
+    "amount_at_risk": 1127.36,
+    "currency": "PHP",
+    "detected_at": "2026-02-22 06:34:01",
+    "merchant_id": "MERCH-09",
+    "merchant_name": "Garcia-James",
+    "payment_method": "visa",
+    "processor": "GlobalPay",
+    "details": {
+      "duplicate_count": 2,
+      "settlement_ids": [
+        "SETL-000286",
+        "SETL-DUP-000008"
+      ]
+    }
+  },
+  {
+    "anomaly_id": "ANOM-DUP-000002",
+    "anomaly_type": "DUPLICATE_SETTLEMENT",
+    "severity": "CRITICAL",
+    "transaction_id": "TXN-000029",
+    "settlement_id": "SETL-DUP-000008",
+    "description": "Duplicate settlement: transaction TXN-000029 settled 2 times",
+    "amount_at_risk": 1127.36,
+    "currency": "PHP",
+    "detected_at": "2026-02-22 08:20:16",
+    "merchant_id": "MERCH-09",
+    "merchant_name": "Garcia-James",
+    "payment_method": "visa",
+    "processor": "GlobalPay",
+    "details": {
+      "duplicate_count": 2,
+      "settlement_ids": [
+        "SETL-000286",
+        "SETL-DUP-000008"
+      ]
+    }
+  },
+  {
+    "anomaly_id": "ANOM-DUP-000003",
+    "anomaly_type": "DUPLICATE_SETTLEMENT",
+    "severity": "CRITICAL",
+    "transaction_id": "TXN-000100",
+    "settlement_id": "SETL-000279",
+    "description": "Duplicate settlement: transaction TXN-000100 settled 2 times",
+    "amount_at_risk": 769.19,
+    "currency": "SGD",
+    "detected_at": "2026-02-17 05:31:23",
+    "merchant_id": "MERCH-06",
+    "merchant_name": "Gardner, Robinson and Lawrence",
+    "payment_method": "grab_pay",
+    "processor": "LocalProcessor",
+    "details": {
+      "duplicate_count": 2,
+      "settlement_ids": [
+        "SETL-000279",
+        "SETL-DUP-000001"
+      ]
+    }
+  },
+  {
+    "anomaly_id": "ANOM-DUP-000004",
+    "anomaly_type": "DUPLICATE_SETTLEMENT",
+    "severity": "CRITICAL",
+    "transaction_id": "TXN-000100",
+    "settlement_id": "SETL-DUP-000001",
+    "description": "Duplicate settlement: transaction TXN-000100 settled 2 times",
+    "amount_at_risk": 769.19,
+    "currency": "SGD",
+    "detected_at": "2026-02-17 09:55:17",
+    "merchant_id": "MERCH-06",
+    "merchant_name": "Gardner, Robinson and Lawrence",
+    "payment_method": "grab_pay",
+    "processor": "LocalProcessor",
+    "details": {
+      "duplicate_count": 2,
+      "settlement_ids": [
+        "SETL-000279",
+        "SETL-DUP-000001"
+      ]
+    }
+  },
+  {
+    "anomaly_id": "ANOM-DUP-000005",
+    "anomaly_type": "DUPLICATE_SETTLEMENT",
+    "severity": "CRITICAL",
+    "transaction_id": "TXN-000149",
+    "settlement_id": "SETL-000287",
+    "description": "Duplicate settlement: transaction TXN-000149 settled 2 times",
+    "amount_at_risk": 3908.72,
+    "currency": "USD",
+    "detected_at": "2026-02-22 06:08:56",
+    "merchant_id": "MERCH-11",
+    "merchant_name": "Blair PLC",
+    "payment_method": "visa",
+    "processor": "AsiaPay",
+    "details": {
+      "duplicate_count": 2,
+      "settlement_ids": [
+        "SETL-000287",
+        "SETL-DUP-000009"
+      ]
+    }
+  },
+  {
+    "anomaly_id": "ANOM-DUP-000006",
+    "anomaly_type": "DUPLICATE_SETTLEMENT",
+    "severity": "CRITICAL",
+    "transaction_id": "TXN-000149",
+    "settlement_id": "SETL-DUP-000009",
+    "description": "Duplicate settlement: transaction TXN-000149 settled 2 times",
+    "amount_at_risk": 3908.72,
+    "currency": "USD",
+    "detected_at": "2026-02-22 10:42:26",
+    "merchant_id": "MERCH-11",
+    "merchant_name": "Blair PLC",
+    "payment_method": "visa",
+    "processor": "AsiaPay",
+    "details": {
+      "duplicate_count": 2,
+      "settlement_ids": [
+        "SETL-000287",
+        "SETL-DUP-000009"
+      ]
+    }
+  },
+  {
+    "anomaly_id": "ANOM-DUP-000007",
+    "anomaly_type": "DUPLICATE_SETTLEMENT",
+    "severity": "CRITICAL",
+    "transaction_id": "TXN-000176",
+    "settlement_id": "SETL-000284",
+    "description": "Duplicate settlement: transaction TXN-000176 settled 2 times",
+    "amount_at_risk": 4753.02,
+    "currency": "USD",
+    "detected_at": "2026-02-21 19:06:05",
+    "merchant_id": "MERCH-06",
+    "merchant_name": "Gardner, Robinson and Lawrence",
+    "payment_method": "grab_pay",
+    "processor": "AsiaPay",
+    "details": {
+      "duplicate_count": 2,
+      "settlement_ids": [
+        "SETL-000284",
+        "SETL-DUP-000006"
+      ]
+    }
+  },
+  {
+    "anomaly_id": "ANOM-DUP-000008",
+    "anomaly_type": "DUPLICATE_SETTLEMENT",
+    "severity": "CRITICAL",
+    "transaction_id": "TXN-000176",
+    "settlement_id": "SETL-DUP-000006",
+    "description": "Duplicate settlement: transaction TXN-000176 settled 2 times",
+    "amount_at_risk": 4753.02,
+    "currency": "USD",
+    "detected_at": "2026-02-21 23:40:00",
+    "merchant_id": "MERCH-06",
+    "merchant_name": "Gardner, Robinson and Lawrence",
+    "payment_method": "grab_pay",
+    "processor": "AsiaPay",
+    "details": {
+      "duplicate_count": 2,
+      "settlement_ids": [
+        "SETL-000284",
+        "SETL-DUP-000006"
+      ]
+    }
+  },
+  {
+    "anomaly_id": "ANOM-DUP-000009",
+    "anomaly_type": "DUPLICATE_SETTLEMENT",
+    "severity": "CRITICAL",
+    "transaction_id": "TXN-000184",
+    "settlement_id": "SETL-000280",
+    "description": "Duplicate settlement: transaction TXN-000184 settled 2 times",
+    "amount_at_risk": 3891.2,
+    "currency": "USD",
+    "detected_at": "2026-02-24 20:30:12",
+    "merchant_id": "MERCH-12",
+    "merchant_name": "Dudley Group",
+    "payment_method": "grab_pay",
+    "processor": "AsiaPay",
+    "details": {
+      "duplicate_count": 2,
+      "settlement_ids": [
+        "SETL-000280",
+        "SETL-DUP-000002"
+      ]
+    }
+  },
+  {
+    "anomaly_id": "ANOM-DUP-000010",
+    "anomaly_type": "DUPLICATE_SETTLEMENT",
+    "severity": "CRITICAL",
+    "transaction_id": "TXN-000184",
+    "settlement_id": "SETL-DUP-000002",
+    "description": "Duplicate settlement: transaction TXN-000184 settled 2 times",
+    "amount_at_risk": 3891.2,
+    "currency": "USD",
+    "detected_at": "2026-02-25 00:48:24",
+    "merchant_id": "MERCH-12",
+    "merchant_name": "Dudley Group",
+    "payment_method": "grab_pay",
+    "processor": "AsiaPay",
+    "details": {
+      "duplicate_count": 2,
+      "settlement_ids": [
+        "SETL-000280",
+        "SETL-DUP-000002"
+      ]
+    }
+  },
+  {
+    "anomaly_id": "ANOM-DUP-000011",
+    "anomaly_type": "DUPLICATE_SETTLEMENT",
+    "severity": "CRITICAL",
+    "transaction_id": "TXN-000193",
+    "settlement_id": "SETL-000288",
+    "description": "Duplicate settlement: transaction TXN-000193 settled 2 times",
+    "amount_at_risk": 3724.22,
+    "currency": "USD",
+    "detected_at": "2026-02-21 11:26:47",
+    "merchant_id": "MERCH-02",
+    "merchant_name": "Doyle Ltd",
+    "payment_method": "grab_pay",
+    "processor": "GlobalPay",
+    "details": {
+      "duplicate_count": 2,
+      "settlement_ids": [
+        "SETL-000288",
+        "SETL-DUP-000010"
+      ]
+    }
+  },
+  {
+    "anomaly_id": "ANOM-DUP-000012",
+    "anomaly_type": "DUPLICATE_SETTLEMENT",
+    "severity": "CRITICAL",
+    "transaction_id": "TXN-000193",
+    "settlement_id": "SETL-DUP-000010",
+    "description": "Duplicate settlement: transaction TXN-000193 settled 2 times",
+    "amount_at_risk": 3724.22,
+    "currency": "USD",
+    "detected_at": "2026-02-21 15:36:57",
+    "merchant_id": "MERCH-02",
+    "merchant_name": "Doyle Ltd",
+    "payment_method": "grab_pay",
+    "processor": "GlobalPay",
+    "details": {
+      "duplicate_count": 2,
+      "settlement_ids": [
+        "SETL-000288",
+        "SETL-DUP-000010"
+      ]
+    }
+  },
+  {
+    "anomaly_id": "ANOM-DUP-000013",
+    "anomaly_type": "DUPLICATE_SETTLEMENT",
+    "severity": "CRITICAL",
+    "transaction_id": "TXN-000207",
+    "settlement_id": "SETL-000281",
+    "description": "Duplicate settlement: transaction TXN-000207 settled 2 times",
+    "amount_at_risk": 43.61,
+    "currency": "PHP",
+    "detected_at": "2026-02-23 05:26:23",
+    "merchant_id": "MERCH-05",
+    "merchant_name": "Guzman, Hoffman and Baldwin",
+    "payment_method": "gcash",
+    "processor": "GlobalPay",
+    "details": {
+      "duplicate_count": 2,
+      "settlement_ids": [
+        "SETL-000281",
+        "SETL-DUP-000003"
+      ]
+    }
+  },
+  {
+    "anomaly_id": "ANOM-DUP-000014",
+    "anomaly_type": "DUPLICATE_SETTLEMENT",
+    "severity": "CRITICAL",
+    "transaction_id": "TXN-000207",
+    "settlement_id": "SETL-DUP-000003",
+    "description": "Duplicate settlement: transaction TXN-000207 settled 2 times",
+    "amount_at_risk": 43.61,
+    "currency": "PHP",
+    "detected_at": "2026-02-23 06:52:05",
+    "merchant_id": "MERCH-05",
+    "merchant_name": "Guzman, Hoffman and Baldwin",
+    "payment_method": "gcash",
+    "processor": "GlobalPay",
+    "details": {
+      "duplicate_count": 2,
+      "settlement_ids": [
+        "SETL-000281",
+        "SETL-DUP-000003"
+      ]
+    }
+  },
+  {
+    "anomaly_id": "ANOM-DUP-000015",
+    "anomaly_type": "DUPLICATE_SETTLEMENT",
+    "severity": "CRITICAL",
+    "transaction_id": "TXN-000248",
+    "settlement_id": "SETL-000285",
+    "description": "Duplicate settlement: transaction TXN-000248 settled 2 times",
+    "amount_at_risk": 4184.26,
+    "currency": "PHP",
+    "detected_at": "2026-02-26 14:29:40",
+    "merchant_id": "MERCH-10",
+    "merchant_name": "Abbott-Munoz",
+    "payment_method": "visa",
+    "processor": "GlobalPay",
+    "details": {
+      "duplicate_count": 2,
+      "settlement_ids": [
+        "SETL-000285",
+        "SETL-DUP-000007"
+      ]
+    }
+  },
+  {
+    "anomaly_id": "ANOM-DUP-000016",
+    "anomaly_type": "DUPLICATE_SETTLEMENT",
+    "severity": "CRITICAL",
+    "transaction_id": "TXN-000248",
+    "settlement_id": "SETL-DUP-000007",
+    "description": "Duplicate settlement: transaction TXN-000248 settled 2 times",
+    "amount_at_risk": 4184.26,
+    "currency": "PHP",
+    "detected_at": "2026-02-26 15:54:16",
+    "merchant_id": "MERCH-10",
+    "merchant_name": "Abbott-Munoz",
+    "payment_method": "visa",
+    "processor": "GlobalPay",
+    "details": {
+      "duplicate_count": 2,
+      "settlement_ids": [
+        "SETL-000285",
+        "SETL-DUP-000007"
+      ]
+    }
+  },
+  {
+    "anomaly_id": "ANOM-DUP-000017",
+    "anomaly_type": "DUPLICATE_SETTLEMENT",
+    "severity": "CRITICAL",
+    "transaction_id": "TXN-000263",
+    "settlement_id": "SETL-000283",
+    "description": "Duplicate settlement: transaction TXN-000263 settled 2 times",
+    "amount_at_risk": 3589.73,
+    "currency": "PHP",
+    "detected_at": "2026-02-16 07:38:13",
+    "merchant_id": "MERCH-05",
+    "merchant_name": "Guzman, Hoffman and Baldwin",
+    "payment_method": "grab_pay",
+    "processor": "LocalProcessor",
+    "details": {
+      "duplicate_count": 2,
+      "settlement_ids": [
+        "SETL-000283",
+        "SETL-DUP-000005"
+      ]
+    }
+  },
+  {
+    "anomaly_id": "ANOM-DUP-000018",
+    "anomaly_type": "DUPLICATE_SETTLEMENT",
+    "severity": "CRITICAL",
+    "transaction_id": "TXN-000263",
+    "settlement_id": "SETL-DUP-000005",
+    "description": "Duplicate settlement: transaction TXN-000263 settled 2 times",
+    "amount_at_risk": 3589.73,
+    "currency": "PHP",
+    "detected_at": "2026-02-16 12:37:37",
+    "merchant_id": "MERCH-05",
+    "merchant_name": "Guzman, Hoffman and Baldwin",
+    "payment_method": "grab_pay",
+    "processor": "LocalProcessor",
+    "details": {
+      "duplicate_count": 2,
+      "settlement_ids": [
+        "SETL-000283",
+        "SETL-DUP-000005"
+      ]
+    }
+  },
+  {
+    "anomaly_id": "ANOM-DUP-000019",
+    "anomaly_type": "DUPLICATE_SETTLEMENT",
+    "severity": "CRITICAL",
+    "transaction_id": "TXN-000280",
+    "settlement_id": "SETL-000282",
+    "description": "Duplicate settlement: transaction TXN-000280 settled 2 times",
+    "amount_at_risk": 3840.07,
+    "currency": "SGD",
+    "detected_at": "2026-02-15 05:17:58",
+    "merchant_id": "MERCH-09",
+    "merchant_name": "Garcia-James",
+    "payment_method": "bank_transfer",
+    "processor": "GlobalPay",
+    "details": {
+      "duplicate_count": 2,
+      "settlement_ids": [
+        "SETL-000282",
+        "SETL-DUP-000004"
+      ]
+    }
+  },
+  {
+    "anomaly_id": "ANOM-DUP-000020",
+    "anomaly_type": "DUPLICATE_SETTLEMENT",
+    "severity": "CRITICAL",
+    "transaction_id": "TXN-000280",
+    "settlement_id": "SETL-DUP-000004",
+    "description": "Duplicate settlement: transaction TXN-000280 settled 2 times",
+    "amount_at_risk": 3840.07,
+    "currency": "SGD",
+    "detected_at": "2026-02-15 09:23:33",
+    "merchant_id": "MERCH-09",
+    "merchant_name": "Garcia-James",
+    "payment_method": "bank_transfer",
+    "processor": "GlobalPay",
+    "details": {
+      "duplicate_count": 2,
+      "settlement_ids": [
+        "SETL-000282",
+        "SETL-DUP-000004"
+      ]
+    }
+  },
+  {
+    "anomaly_id": "ANOM-AMT-000001",
+    "anomaly_type": "AMOUNT_MISMATCH",
+    "severity": "HIGH",
+    "transaction_id": "TXN-000006",
+    "settlement_id": "SETL-AMT-000001",
+    "description": "Amount mismatch: expected 488.1 USD, settled 475.51 (2.58% diff)",
+    "amount_at_risk": 488.1,
+    "currency": "USD",
+    "detected_at": "2026-02-21 08:44:32",
+    "merchant_id": "MERCH-06",
+    "merchant_name": "Gardner, Robinson and Lawrence",
+    "payment_method": "visa",
+    "processor": "AsiaPay",
+    "details": {
+      "expected_amount": 488.1,
+      "settled_amount": 475.51,
+      "abs_diff": 12.59,
+      "pct_diff": 2.5794
+    }
+  },
+  {
+    "anomaly_id": "ANOM-AMT-000003",
+    "anomaly_type": "AMOUNT_MISMATCH",
+    "severity": "HIGH",
+    "transaction_id": "TXN-000190",
+    "settlement_id": "SETL-AMT-000003",
+    "description": "Amount mismatch: expected 4328.13 USD, settled 4195.22 (3.07% diff)",
+    "amount_at_risk": 4328.13,
+    "currency": "USD",
+    "detected_at": "2026-02-23 00:01:32",
+    "merchant_id": "MERCH-12",
+    "merchant_name": "Dudley Group",
+    "payment_method": "bank_transfer",
+    "processor": "LocalProcessor",
+    "details": {
+      "expected_amount": 4328.13,
+      "settled_amount": 4195.22,
+      "abs_diff": 132.91,
+      "pct_diff": 3.0708
+    }
+  },
+  {
+    "anomaly_id": "ANOM-AMT-000005",
+    "anomaly_type": "AMOUNT_MISMATCH",
+    "severity": "HIGH",
+    "transaction_id": "TXN-000162",
+    "settlement_id": "SETL-AMT-000005",
+    "description": "Amount mismatch: expected 3184.91 SGD, settled 3049.69 (4.25% diff)",
+    "amount_at_risk": 3184.91,
+    "currency": "SGD",
+    "detected_at": "2026-02-18 16:19:35",
+    "merchant_id": "MERCH-04",
+    "merchant_name": "Davis and Sons",
+    "payment_method": "gcash",
+    "processor": "GlobalPay",
+    "details": {
+      "expected_amount": 3184.91,
+      "settled_amount": 3049.69,
+      "abs_diff": 135.22,
+      "pct_diff": 4.2456
+    }
+  },
+  {
+    "anomaly_id": "ANOM-TIM-000004",
+    "anomaly_type": "TIMING_ANOMALY",
+    "severity": "HIGH",
+    "transaction_id": "TXN-000109",
+    "settlement_id": "SETL-TIM-000001",
+    "description": "Timing anomaly: gcash settled in 56.1h (expected 0\u201324h)",
+    "amount_at_risk": 3515.76,
+    "currency": "SGD",
+    "detected_at": "2026-02-20 21:54:53",
+    "merchant_id": "MERCH-12",
+    "merchant_name": "Dudley Group",
+    "payment_method": "gcash",
+    "processor": "AsiaPay",
+    "details": {
+      "hours_elapsed": 56.095,
+      "expected_min_h": 0,
+      "expected_max_h": 24,
+      "payment_method": "gcash"
+    }
+  },
+  {
+    "anomaly_id": "ANOM-TIM-000007",
+    "anomaly_type": "TIMING_ANOMALY",
+    "severity": "HIGH",
+    "transaction_id": "TXN-000080",
+    "settlement_id": "SETL-TIM-000004",
+    "description": "Timing anomaly: gcash settled in 55.3h (expected 0\u201324h)",
+    "amount_at_risk": 4200.12,
+    "currency": "PHP",
+    "detected_at": "2026-02-21 00:50:55",
+    "merchant_id": "MERCH-08",
+    "merchant_name": "Henderson, Ramirez and Lewis",
+    "payment_method": "gcash",
+    "processor": "GlobalPay",
+    "details": {
+      "hours_elapsed": 55.3033,
+      "expected_min_h": 0,
+      "expected_max_h": 24,
+      "payment_method": "gcash"
+    }
+  },
+  {
+    "anomaly_id": "ANOM-ORP-000001",
+    "anomaly_type": "ORPHANED_SETTLEMENT",
+    "severity": "HIGH",
+    "transaction_id": "TXN-ORPHAN-00001",
+    "settlement_id": "SETL-ORP-000001",
+    "description": "Orphaned settlement: no transaction found for SETL-ORP-000001",
+    "amount_at_risk": 2481.53,
+    "currency": "PHP",
+    "detected_at": "2026-02-21 14:30:25",
+    "merchant_id": null,
+    "merchant_name": null,
+    "payment_method": null,
+    "processor": "AsiaPay",
+    "details": {
+      "settlement_id": "SETL-ORP-000001",
+      "processor": "AsiaPay"
+    }
+  },
+  {
+    "anomaly_id": "ANOM-ORP-000002",
+    "anomaly_type": "ORPHANED_SETTLEMENT",
+    "severity": "HIGH",
+    "transaction_id": "TXN-ORPHAN-00002",
+    "settlement_id": "SETL-ORP-000002",
+    "description": "Orphaned settlement: no transaction found for SETL-ORP-000002",
+    "amount_at_risk": 3085.26,
+    "currency": "PHP",
+    "detected_at": "2026-02-20 01:31:48",
+    "merchant_id": null,
+    "merchant_name": null,
+    "payment_method": null,
+    "processor": "AsiaPay",
+    "details": {
+      "settlement_id": "SETL-ORP-000002",
+      "processor": "AsiaPay"
+    }
+  },
+  {
+    "anomaly_id": "ANOM-ORP-000003",
+    "anomaly_type": "ORPHANED_SETTLEMENT",
+    "severity": "HIGH",
+    "transaction_id": "TXN-ORPHAN-00003",
+    "settlement_id": "SETL-ORP-000003",
+    "description": "Orphaned settlement: no transaction found for SETL-ORP-000003",
+    "amount_at_risk": 2292.02,
+    "currency": "PHP",
+    "detected_at": "2026-02-21 05:18:05",
+    "merchant_id": null,
+    "merchant_name": null,
+    "payment_method": null,
+    "processor": "GlobalPay",
+    "details": {
+      "settlement_id": "SETL-ORP-000003",
+      "processor": "GlobalPay"
+    }
+  },
+  {
+    "anomaly_id": "ANOM-ORP-000004",
+    "anomaly_type": "ORPHANED_SETTLEMENT",
+    "severity": "HIGH",
+    "transaction_id": "TXN-ORPHAN-00004",
+    "settlement_id": "SETL-ORP-000004",
+    "description": "Orphaned settlement: no transaction found for SETL-ORP-000004",
+    "amount_at_risk": 681.77,
+    "currency": "PHP",
+    "detected_at": "2026-02-19 23:58:18",
+    "merchant_id": null,
+    "merchant_name": null,
+    "payment_method": null,
+    "processor": "LocalProcessor",
+    "details": {
+      "settlement_id": "SETL-ORP-000004",
+      "processor": "LocalProcessor"
+    }
+  },
+  {
+    "anomaly_id": "ANOM-ORP-000005",
+    "anomaly_type": "ORPHANED_SETTLEMENT",
+    "severity": "HIGH",
+    "transaction_id": "TXN-ORPHAN-00005",
+    "settlement_id": "SETL-ORP-000005",
+    "description": "Orphaned settlement: no transaction found for SETL-ORP-000005",
+    "amount_at_risk": 38.8,
+    "currency": "USD",
+    "detected_at": "2026-02-22 16:26:53",
+    "merchant_id": null,
+    "merchant_name": null,
+    "payment_method": null,
+    "processor": "LocalProcessor",
+    "details": {
+      "settlement_id": "SETL-ORP-000005",
+      "processor": "LocalProcessor"
+    }
+  },
+  {
+    "anomaly_id": "ANOM-AMT-000002",
+    "anomaly_type": "AMOUNT_MISMATCH",
+    "severity": "MEDIUM",
+    "transaction_id": "TXN-000116",
+    "settlement_id": "SETL-AMT-000002",
+    "description": "Amount mismatch: expected 4111.47 PHP, settled 4137.78 (0.64% diff)",
+    "amount_at_risk": 4111.47,
+    "currency": "PHP",
+    "detected_at": "2026-02-22 11:42:03",
+    "merchant_id": "MERCH-01",
+    "merchant_name": "Rodriguez, Figueroa and Sanchez",
+    "payment_method": "grab_pay",
+    "processor": "GlobalPay",
+    "details": {
+      "expected_amount": 4111.47,
+      "settled_amount": 4137.78,
+      "abs_diff": 26.31,
+      "pct_diff": 0.6399
+    }
+  },
+  {
+    "anomaly_id": "ANOM-AMT-000004",
+    "anomaly_type": "AMOUNT_MISMATCH",
+    "severity": "MEDIUM",
+    "transaction_id": "TXN-000153",
+    "settlement_id": "SETL-AMT-000004",
+    "description": "Amount mismatch: expected 3471.54 USD, settled 3493.58 (0.63% diff)",
+    "amount_at_risk": 3471.54,
+    "currency": "USD",
+    "detected_at": "2026-02-12 19:20:29",
+    "merchant_id": "MERCH-12",
+    "merchant_name": "Dudley Group",
+    "payment_method": "grab_pay",
+    "processor": "GlobalPay",
+    "details": {
+      "expected_amount": 3471.54,
+      "settled_amount": 3493.58,
+      "abs_diff": 22.04,
+      "pct_diff": 0.6349
+    }
+  },
+  {
+    "anomaly_id": "ANOM-AMT-000006",
+    "anomaly_type": "AMOUNT_MISMATCH",
+    "severity": "MEDIUM",
+    "transaction_id": "TXN-000007",
+    "settlement_id": "SETL-AMT-000006",
+    "description": "Amount mismatch: expected 628.51 SGD, settled 633.3 (0.76% diff)",
+    "amount_at_risk": 628.51,
+    "currency": "SGD",
+    "detected_at": "2026-02-21 04:48:29",
+    "merchant_id": "MERCH-01",
+    "merchant_name": "Rodriguez, Figueroa and Sanchez",
+    "payment_method": "grab_pay",
+    "processor": "LocalProcessor",
+    "details": {
+      "expected_amount": 628.51,
+      "settled_amount": 633.3,
+      "abs_diff": 4.79,
+      "pct_diff": 0.7621
+    }
+  },
+  {
+    "anomaly_id": "ANOM-AMT-000007",
+    "anomaly_type": "AMOUNT_MISMATCH",
+    "severity": "MEDIUM",
+    "transaction_id": "TXN-000252",
+    "settlement_id": "SETL-AMT-000007",
+    "description": "Amount mismatch: expected 4367.29 SGD, settled 4403.02 (0.82% diff)",
+    "amount_at_risk": 4367.29,
+    "currency": "SGD",
+    "detected_at": "2026-02-16 05:32:56",
+    "merchant_id": "MERCH-09",
+    "merchant_name": "Garcia-James",
+    "payment_method": "visa",
+    "processor": "AsiaPay",
+    "details": {
+      "expected_amount": 4367.29,
+      "settled_amount": 4403.02,
+      "abs_diff": 35.73,
+      "pct_diff": 0.8181
+    }
+  },
+  {
+    "anomaly_id": "ANOM-TIM-000001",
+    "anomaly_type": "TIMING_ANOMALY",
+    "severity": "MEDIUM",
+    "transaction_id": "TXN-000100",
+    "settlement_id": "SETL-DUP-000001",
+    "description": "Timing anomaly: grab_pay settled in 27.3h (expected 0\u201324h)",
+    "amount_at_risk": 769.19,
+    "currency": "SGD",
+    "detected_at": "2026-02-17 09:55:17",
+    "merchant_id": "MERCH-06",
+    "merchant_name": "Gardner, Robinson and Lawrence",
+    "payment_method": "grab_pay",
+    "processor": "LocalProcessor",
+    "details": {
+      "hours_elapsed": 27.3147,
+      "expected_min_h": 0,
+      "expected_max_h": 24,
+      "payment_method": "grab_pay"
+    }
+  },
+  {
+    "anomaly_id": "ANOM-TIM-000002",
+    "anomaly_type": "TIMING_ANOMALY",
+    "severity": "MEDIUM",
+    "transaction_id": "TXN-000176",
+    "settlement_id": "SETL-DUP-000006",
+    "description": "Timing anomaly: grab_pay settled in 28.4h (expected 0\u201324h)",
+    "amount_at_risk": 4753.02,
+    "currency": "USD",
+    "detected_at": "2026-02-21 23:40:00",
+    "merchant_id": "MERCH-06",
+    "merchant_name": "Gardner, Robinson and Lawrence",
+    "payment_method": "grab_pay",
+    "processor": "AsiaPay",
+    "details": {
+      "hours_elapsed": 28.3872,
+      "expected_min_h": 0,
+      "expected_max_h": 24,
+      "payment_method": "grab_pay"
+    }
+  },
+  {
+    "anomaly_id": "ANOM-TIM-000003",
+    "anomaly_type": "TIMING_ANOMALY",
+    "severity": "MEDIUM",
+    "transaction_id": "TXN-000149",
+    "settlement_id": "SETL-DUP-000009",
+    "description": "Timing anomaly: visa settled in 96.3h (expected 24\u201396h)",
+    "amount_at_risk": 3908.72,
+    "currency": "USD",
+    "detected_at": "2026-02-22 10:42:26",
+    "merchant_id": "MERCH-11",
+    "merchant_name": "Blair PLC",
+    "payment_method": "visa",
+    "processor": "AsiaPay",
+    "details": {
+      "hours_elapsed": 96.3206,
+      "expected_min_h": 24,
+      "expected_max_h": 96,
+      "payment_method": "visa"
+    }
+  },
+  {
+    "anomaly_id": "ANOM-TIM-000005",
+    "anomaly_type": "TIMING_ANOMALY",
+    "severity": "MEDIUM",
+    "transaction_id": "TXN-000051",
+    "settlement_id": "SETL-TIM-000002",
+    "description": "Timing anomaly: gcash settled in 27.0h (expected 0\u201324h)",
+    "amount_at_risk": 1057.1,
+    "currency": "PHP",
+    "detected_at": "2026-02-21 10:47:14",
+    "merchant_id": "MERCH-03",
+    "merchant_name": "Mcclain, Miller and Henderson",
+    "payment_method": "gcash",
+    "processor": "LocalProcessor",
+    "details": {
+      "hours_elapsed": 27.0453,
+      "expected_min_h": 0,
+      "expected_max_h": 24,
+      "payment_method": "gcash"
+    }
+  },
+  {
+    "anomaly_id": "ANOM-TIM-000006",
+    "anomaly_type": "TIMING_ANOMALY",
+    "severity": "MEDIUM",
+    "transaction_id": "TXN-000285",
+    "settlement_id": "SETL-TIM-000003",
+    "description": "Timing anomaly: visa settled in 108.2h (expected 24\u201396h)",
+    "amount_at_risk": 232.08,
+    "currency": "USD",
+    "detected_at": "2026-03-02 12:10:11",
+    "merchant_id": "MERCH-10",
+    "merchant_name": "Abbott-Munoz",
+    "payment_method": "visa",
+    "processor": "GlobalPay",
+    "details": {
+      "hours_elapsed": 108.1767,
+      "expected_min_h": 24,
+      "expected_max_h": 96,
+      "payment_method": "visa"
+    }
+  },
+  {
+    "anomaly_id": "ANOM-TIM-000008",
+    "anomaly_type": "TIMING_ANOMALY",
+    "severity": "MEDIUM",
+    "transaction_id": "TXN-000067",
+    "settlement_id": "SETL-TIM-000005",
+    "description": "Timing anomaly: gcash settled in 26.8h (expected 0\u201324h)",
+    "amount_at_risk": 1573.01,
+    "currency": "SGD",
+    "detected_at": "2026-02-16 03:24:01",
+    "merchant_id": "MERCH-02",
+    "merchant_name": "Doyle Ltd",
+    "payment_method": "gcash",
+    "processor": "LocalProcessor",
+    "details": {
+      "hours_elapsed": 26.8011,
+      "expected_min_h": 0,
+      "expected_max_h": 24,
+      "payment_method": "gcash"
+    }
+  }
+]

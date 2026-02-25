@@ -1,0 +1,301 @@
+transaction_id,merchant_id,merchant_name,amount,currency,payment_method,processor,captured_at,status
+TXN-000001,MERCH-11,Blair PLC,1378.77,USD,visa,LocalProcessor,2026-02-17 10:01:45,captured
+TXN-000002,MERCH-02,Doyle Ltd,2954.51,SGD,bank_transfer,GlobalPay,2026-02-12 18:30:52,refunded
+TXN-000003,MERCH-04,Davis and Sons,137.55,USD,bank_transfer,LocalProcessor,2026-02-16 19:49:51,captured
+TXN-000004,MERCH-12,Dudley Group,2248.8,SGD,grab_pay,GlobalPay,2026-02-18 18:03:27,captured
+TXN-000005,MERCH-01,"Rodriguez, Figueroa and Sanchez",1392.97,USD,grab_pay,AsiaPay,2026-02-17 05:25:44,captured
+TXN-000006,MERCH-06,"Gardner, Robinson and Lawrence",488.1,USD,visa,AsiaPay,2026-02-20 08:22:06,captured
+TXN-000007,MERCH-01,"Rodriguez, Figueroa and Sanchez",628.51,SGD,grab_pay,LocalProcessor,2026-02-21 04:30:43,refunded
+TXN-000008,MERCH-05,"Guzman, Hoffman and Baldwin",2888.87,SGD,bank_transfer,AsiaPay,2026-02-13 16:31:06,refunded
+TXN-000009,MERCH-04,Davis and Sons,4333.09,PHP,visa,GlobalPay,2026-02-21 05:26:21,captured
+TXN-000010,MERCH-11,Blair PLC,1779.58,PHP,mastercard,AsiaPay,2026-02-18 11:31:32,captured
+TXN-000011,MERCH-11,Blair PLC,3176.72,SGD,visa,LocalProcessor,2026-02-24 23:09:31,captured
+TXN-000012,MERCH-03,"Mcclain, Miller and Henderson",4947.67,PHP,grab_pay,AsiaPay,2026-02-25 12:26:47,captured
+TXN-000013,MERCH-06,"Gardner, Robinson and Lawrence",4026.2,USD,mastercard,GlobalPay,2026-02-21 17:41:42,captured
+TXN-000014,MERCH-04,Davis and Sons,3278.92,SGD,gcash,GlobalPay,2026-02-21 14:28:19,captured
+TXN-000015,MERCH-11,Blair PLC,702.45,PHP,mastercard,AsiaPay,2026-02-25 15:01:13,captured
+TXN-000016,MERCH-12,Dudley Group,2000.01,SGD,grab_pay,LocalProcessor,2026-02-17 07:45:47,captured
+TXN-000017,MERCH-03,"Mcclain, Miller and Henderson",3780.13,SGD,grab_pay,GlobalPay,2026-02-14 15:52:29,captured
+TXN-000018,MERCH-03,"Mcclain, Miller and Henderson",322.32,SGD,grab_pay,LocalProcessor,2026-02-21 06:18:32,captured
+TXN-000019,MERCH-08,"Henderson, Ramirez and Lewis",4304.59,SGD,gcash,LocalProcessor,2026-02-12 06:41:16,captured
+TXN-000020,MERCH-02,Doyle Ltd,3844.15,SGD,bank_transfer,AsiaPay,2026-02-20 06:09:58,captured
+TXN-000021,MERCH-07,Blake and Sons,4769.31,USD,grab_pay,GlobalPay,2026-02-18 09:26:05,captured
+TXN-000022,MERCH-03,"Mcclain, Miller and Henderson",1495.73,SGD,visa,LocalProcessor,2026-02-24 07:44:05,captured
+TXN-000023,MERCH-03,"Mcclain, Miller and Henderson",4767.73,PHP,mastercard,LocalProcessor,2026-02-24 20:57:11,captured
+TXN-000024,MERCH-10,Abbott-Munoz,563.78,PHP,grab_pay,GlobalPay,2026-02-20 19:27:04,captured
+TXN-000025,MERCH-05,"Guzman, Hoffman and Baldwin",4390.66,USD,visa,GlobalPay,2026-02-13 21:52:44,refunded
+TXN-000026,MERCH-08,"Henderson, Ramirez and Lewis",646.32,USD,bank_transfer,GlobalPay,2026-02-23 12:52:18,captured
+TXN-000027,MERCH-03,"Mcclain, Miller and Henderson",2118.57,PHP,bank_transfer,LocalProcessor,2026-02-17 03:22:52,captured
+TXN-000028,MERCH-12,Dudley Group,1562.02,SGD,mastercard,LocalProcessor,2026-02-21 01:31:58,captured
+TXN-000029,MERCH-09,Garcia-James,1127.36,PHP,visa,GlobalPay,2026-02-20 04:56:55,refunded
+TXN-000030,MERCH-09,Garcia-James,40.92,USD,bank_transfer,GlobalPay,2026-02-13 10:17:46,captured
+TXN-000031,MERCH-01,"Rodriguez, Figueroa and Sanchez",1193.83,PHP,visa,LocalProcessor,2026-02-23 18:46:26,captured
+TXN-000032,MERCH-03,"Mcclain, Miller and Henderson",2365.99,SGD,bank_transfer,LocalProcessor,2026-02-23 11:31:35,captured
+TXN-000033,MERCH-04,Davis and Sons,2158.1,USD,visa,LocalProcessor,2026-02-22 06:45:07,captured
+TXN-000034,MERCH-12,Dudley Group,2016.09,USD,visa,GlobalPay,2026-02-20 05:39:28,captured
+TXN-000035,MERCH-02,Doyle Ltd,2683.75,USD,mastercard,GlobalPay,2026-02-15 09:39:42,captured
+TXN-000036,MERCH-05,"Guzman, Hoffman and Baldwin",2218.44,PHP,mastercard,GlobalPay,2026-02-25 08:35:14,refunded
+TXN-000037,MERCH-11,Blair PLC,4632.2,SGD,visa,GlobalPay,2026-02-17 17:42:02,captured
+TXN-000038,MERCH-08,"Henderson, Ramirez and Lewis",4512.7,PHP,mastercard,AsiaPay,2026-02-15 23:54:28,captured
+TXN-000039,MERCH-07,Blake and Sons,2117.92,PHP,grab_pay,AsiaPay,2026-02-25 11:45:29,captured
+TXN-000040,MERCH-08,"Henderson, Ramirez and Lewis",1092.42,USD,mastercard,AsiaPay,2026-02-13 10:04:07,captured
+TXN-000041,MERCH-09,Garcia-James,255.46,USD,gcash,GlobalPay,2026-02-23 13:44:56,captured
+TXN-000042,MERCH-09,Garcia-James,405.16,USD,visa,LocalProcessor,2026-02-16 12:15:02,refunded
+TXN-000043,MERCH-02,Doyle Ltd,603.83,SGD,mastercard,AsiaPay,2026-02-25 19:51:34,captured
+TXN-000044,MERCH-10,Abbott-Munoz,2099.03,USD,bank_transfer,GlobalPay,2026-02-25 17:16:05,captured
+TXN-000045,MERCH-05,"Guzman, Hoffman and Baldwin",1331.74,USD,gcash,GlobalPay,2026-02-15 04:14:30,captured
+TXN-000046,MERCH-05,"Guzman, Hoffman and Baldwin",51.53,PHP,gcash,GlobalPay,2026-02-25 15:58:02,captured
+TXN-000047,MERCH-02,Doyle Ltd,1329.68,SGD,mastercard,LocalProcessor,2026-02-20 11:18:43,captured
+TXN-000048,MERCH-04,Davis and Sons,2193.73,PHP,gcash,GlobalPay,2026-02-25 04:26:49,captured
+TXN-000049,MERCH-10,Abbott-Munoz,3340.98,SGD,bank_transfer,GlobalPay,2026-02-25 11:04:44,captured
+TXN-000050,MERCH-11,Blair PLC,581.57,USD,mastercard,AsiaPay,2026-02-14 14:21:09,captured
+TXN-000051,MERCH-03,"Mcclain, Miller and Henderson",1057.1,PHP,gcash,LocalProcessor,2026-02-20 07:44:31,captured
+TXN-000052,MERCH-11,Blair PLC,1259.35,PHP,bank_transfer,AsiaPay,2026-02-13 05:35:32,refunded
+TXN-000053,MERCH-07,Blake and Sons,1671.11,PHP,visa,GlobalPay,2026-02-15 04:12:27,captured
+TXN-000054,MERCH-05,"Guzman, Hoffman and Baldwin",3529.81,USD,grab_pay,LocalProcessor,2026-02-25 14:45:05,refunded
+TXN-000055,MERCH-02,Doyle Ltd,184.96,SGD,mastercard,LocalProcessor,2026-02-20 23:05:01,captured
+TXN-000056,MERCH-03,"Mcclain, Miller and Henderson",1544.75,PHP,mastercard,GlobalPay,2026-02-12 23:14:24,captured
+TXN-000057,MERCH-04,Davis and Sons,518.45,SGD,mastercard,LocalProcessor,2026-02-25 14:09:19,captured
+TXN-000058,MERCH-07,Blake and Sons,4323.71,SGD,mastercard,GlobalPay,2026-02-16 07:08:24,captured
+TXN-000059,MERCH-01,"Rodriguez, Figueroa and Sanchez",4012.16,USD,gcash,AsiaPay,2026-02-18 00:34:03,captured
+TXN-000060,MERCH-12,Dudley Group,4293.67,USD,grab_pay,GlobalPay,2026-02-17 09:34:36,captured
+TXN-000061,MERCH-08,"Henderson, Ramirez and Lewis",1118.5,PHP,gcash,GlobalPay,2026-02-16 16:30:21,captured
+TXN-000062,MERCH-05,"Guzman, Hoffman and Baldwin",3209.2,USD,gcash,AsiaPay,2026-02-21 16:49:45,captured
+TXN-000063,MERCH-09,Garcia-James,4385.81,PHP,visa,GlobalPay,2026-02-18 08:10:06,captured
+TXN-000064,MERCH-05,"Guzman, Hoffman and Baldwin",2175.65,USD,visa,LocalProcessor,2026-02-19 14:43:48,captured
+TXN-000065,MERCH-09,Garcia-James,954.44,USD,grab_pay,LocalProcessor,2026-02-13 01:51:24,captured
+TXN-000066,MERCH-01,"Rodriguez, Figueroa and Sanchez",3598.55,SGD,bank_transfer,LocalProcessor,2026-02-16 18:46:51,captured
+TXN-000067,MERCH-02,Doyle Ltd,1573.01,SGD,gcash,LocalProcessor,2026-02-15 00:35:57,captured
+TXN-000068,MERCH-05,"Guzman, Hoffman and Baldwin",2044.92,SGD,gcash,LocalProcessor,2026-02-21 18:24:53,captured
+TXN-000069,MERCH-09,Garcia-James,3326.32,USD,mastercard,AsiaPay,2026-02-21 04:52:04,captured
+TXN-000070,MERCH-03,"Mcclain, Miller and Henderson",2033.35,SGD,bank_transfer,AsiaPay,2026-02-12 00:14:10,captured
+TXN-000071,MERCH-04,Davis and Sons,3275.25,PHP,bank_transfer,LocalProcessor,2026-02-23 06:52:29,captured
+TXN-000072,MERCH-11,Blair PLC,3969.71,USD,bank_transfer,AsiaPay,2026-02-16 02:51:07,captured
+TXN-000073,MERCH-05,"Guzman, Hoffman and Baldwin",471.47,SGD,bank_transfer,AsiaPay,2026-02-17 16:49:14,captured
+TXN-000074,MERCH-04,Davis and Sons,235.84,USD,mastercard,GlobalPay,2026-02-23 12:47:12,captured
+TXN-000075,MERCH-02,Doyle Ltd,2880.48,PHP,grab_pay,LocalProcessor,2026-02-21 07:41:00,captured
+TXN-000076,MERCH-04,Davis and Sons,3893.21,USD,visa,GlobalPay,2026-02-17 07:29:02,captured
+TXN-000077,MERCH-12,Dudley Group,2789.24,SGD,grab_pay,GlobalPay,2026-02-14 22:41:46,captured
+TXN-000078,MERCH-08,"Henderson, Ramirez and Lewis",2979.28,SGD,bank_transfer,LocalProcessor,2026-02-22 17:49:02,captured
+TXN-000079,MERCH-12,Dudley Group,2232.34,SGD,grab_pay,LocalProcessor,2026-02-15 20:42:57,captured
+TXN-000080,MERCH-08,"Henderson, Ramirez and Lewis",4200.12,PHP,gcash,GlobalPay,2026-02-18 17:32:43,captured
+TXN-000081,MERCH-09,Garcia-James,2202.16,PHP,mastercard,AsiaPay,2026-02-18 22:26:54,captured
+TXN-000082,MERCH-06,"Gardner, Robinson and Lawrence",696.18,PHP,bank_transfer,GlobalPay,2026-02-17 14:43:09,captured
+TXN-000083,MERCH-03,"Mcclain, Miller and Henderson",2077.27,SGD,mastercard,GlobalPay,2026-02-20 00:45:07,captured
+TXN-000084,MERCH-07,Blake and Sons,1950.44,USD,mastercard,AsiaPay,2026-02-12 11:22:40,captured
+TXN-000085,MERCH-10,Abbott-Munoz,4713.99,PHP,grab_pay,GlobalPay,2026-02-19 05:57:15,captured
+TXN-000086,MERCH-07,Blake and Sons,4489.57,SGD,bank_transfer,LocalProcessor,2026-02-23 20:24:50,captured
+TXN-000087,MERCH-07,Blake and Sons,1683.97,PHP,visa,AsiaPay,2026-02-21 19:31:52,captured
+TXN-000088,MERCH-08,"Henderson, Ramirez and Lewis",139.7,USD,bank_transfer,LocalProcessor,2026-02-21 13:31:59,captured
+TXN-000089,MERCH-11,Blair PLC,2145.92,USD,visa,LocalProcessor,2026-02-23 04:57:30,captured
+TXN-000090,MERCH-05,"Guzman, Hoffman and Baldwin",2276.22,PHP,gcash,GlobalPay,2026-02-20 04:36:28,captured
+TXN-000091,MERCH-07,Blake and Sons,4175.38,PHP,grab_pay,AsiaPay,2026-02-23 09:58:23,refunded
+TXN-000092,MERCH-09,Garcia-James,3252.47,USD,gcash,GlobalPay,2026-02-12 23:27:06,captured
+TXN-000093,MERCH-04,Davis and Sons,766.15,USD,visa,LocalProcessor,2026-02-15 01:31:43,captured
+TXN-000094,MERCH-02,Doyle Ltd,3498.83,SGD,mastercard,AsiaPay,2026-02-20 22:53:48,captured
+TXN-000095,MERCH-10,Abbott-Munoz,4823.78,SGD,visa,GlobalPay,2026-02-14 14:58:18,captured
+TXN-000096,MERCH-05,"Guzman, Hoffman and Baldwin",4707.65,SGD,grab_pay,AsiaPay,2026-02-16 19:32:06,refunded
+TXN-000097,MERCH-12,Dudley Group,3487.48,SGD,mastercard,GlobalPay,2026-02-19 07:41:03,captured
+TXN-000098,MERCH-10,Abbott-Munoz,1739.28,USD,bank_transfer,GlobalPay,2026-02-22 09:32:52,captured
+TXN-000099,MERCH-02,Doyle Ltd,4248.63,SGD,gcash,GlobalPay,2026-02-23 21:33:46,captured
+TXN-000100,MERCH-06,"Gardner, Robinson and Lawrence",769.19,SGD,grab_pay,LocalProcessor,2026-02-16 06:36:24,captured
+TXN-000101,MERCH-11,Blair PLC,3874.33,PHP,bank_transfer,LocalProcessor,2026-02-23 06:48:29,captured
+TXN-000102,MERCH-12,Dudley Group,4259.31,SGD,gcash,AsiaPay,2026-02-14 02:29:04,captured
+TXN-000103,MERCH-08,"Henderson, Ramirez and Lewis",3053.61,USD,grab_pay,LocalProcessor,2026-02-21 04:46:37,captured
+TXN-000104,MERCH-08,"Henderson, Ramirez and Lewis",1064.54,PHP,mastercard,AsiaPay,2026-02-18 06:30:03,captured
+TXN-000105,MERCH-10,Abbott-Munoz,55.7,SGD,gcash,LocalProcessor,2026-02-16 15:17:53,refunded
+TXN-000106,MERCH-12,Dudley Group,3792.03,PHP,grab_pay,LocalProcessor,2026-02-23 13:20:38,captured
+TXN-000107,MERCH-08,"Henderson, Ramirez and Lewis",1474.71,PHP,visa,GlobalPay,2026-02-21 19:34:49,captured
+TXN-000108,MERCH-05,"Guzman, Hoffman and Baldwin",2368.94,SGD,bank_transfer,AsiaPay,2026-02-24 21:17:02,captured
+TXN-000109,MERCH-12,Dudley Group,3515.76,SGD,gcash,AsiaPay,2026-02-18 13:49:11,captured
+TXN-000110,MERCH-04,Davis and Sons,602.18,USD,mastercard,AsiaPay,2026-02-25 00:09:47,captured
+TXN-000111,MERCH-12,Dudley Group,3694.33,USD,mastercard,GlobalPay,2026-02-18 17:04:20,captured
+TXN-000112,MERCH-09,Garcia-James,4163.98,SGD,gcash,GlobalPay,2026-02-19 04:34:32,captured
+TXN-000113,MERCH-03,"Mcclain, Miller and Henderson",2673.0,PHP,visa,LocalProcessor,2026-02-18 15:47:51,refunded
+TXN-000114,MERCH-01,"Rodriguez, Figueroa and Sanchez",4720.73,SGD,gcash,LocalProcessor,2026-02-23 21:57:26,captured
+TXN-000115,MERCH-01,"Rodriguez, Figueroa and Sanchez",2396.18,SGD,gcash,AsiaPay,2026-02-20 06:28:31,captured
+TXN-000116,MERCH-01,"Rodriguez, Figueroa and Sanchez",4111.47,PHP,grab_pay,GlobalPay,2026-02-21 17:25:43,captured
+TXN-000117,MERCH-10,Abbott-Munoz,750.24,SGD,visa,GlobalPay,2026-02-25 15:52:39,captured
+TXN-000118,MERCH-02,Doyle Ltd,3823.4,USD,visa,LocalProcessor,2026-02-17 11:28:19,captured
+TXN-000119,MERCH-07,Blake and Sons,4301.53,PHP,grab_pay,AsiaPay,2026-02-22 09:48:40,captured
+TXN-000120,MERCH-10,Abbott-Munoz,500.67,USD,bank_transfer,LocalProcessor,2026-02-17 01:02:41,captured
+TXN-000121,MERCH-05,"Guzman, Hoffman and Baldwin",1203.13,SGD,visa,GlobalPay,2026-02-25 09:33:30,refunded
+TXN-000122,MERCH-01,"Rodriguez, Figueroa and Sanchez",2971.09,PHP,grab_pay,LocalProcessor,2026-02-19 01:40:14,refunded
+TXN-000123,MERCH-05,"Guzman, Hoffman and Baldwin",4298.74,SGD,gcash,LocalProcessor,2026-02-13 17:27:53,captured
+TXN-000124,MERCH-05,"Guzman, Hoffman and Baldwin",4020.51,SGD,bank_transfer,LocalProcessor,2026-02-16 19:14:15,captured
+TXN-000125,MERCH-09,Garcia-James,4134.02,USD,mastercard,AsiaPay,2026-02-13 17:35:56,refunded
+TXN-000126,MERCH-05,"Guzman, Hoffman and Baldwin",2198.57,SGD,bank_transfer,AsiaPay,2026-02-23 09:02:09,captured
+TXN-000127,MERCH-12,Dudley Group,2702.21,PHP,gcash,LocalProcessor,2026-02-22 15:00:45,refunded
+TXN-000128,MERCH-01,"Rodriguez, Figueroa and Sanchez",1255.59,PHP,gcash,LocalProcessor,2026-02-14 05:12:05,captured
+TXN-000129,MERCH-11,Blair PLC,4997.86,SGD,bank_transfer,GlobalPay,2026-02-18 13:00:04,captured
+TXN-000130,MERCH-03,"Mcclain, Miller and Henderson",2213.94,PHP,bank_transfer,LocalProcessor,2026-02-18 18:02:15,captured
+TXN-000131,MERCH-10,Abbott-Munoz,2352.7,PHP,grab_pay,GlobalPay,2026-02-21 21:52:47,captured
+TXN-000132,MERCH-11,Blair PLC,2061.17,USD,mastercard,AsiaPay,2026-02-24 00:37:52,captured
+TXN-000133,MERCH-07,Blake and Sons,444.86,SGD,visa,AsiaPay,2026-02-18 03:01:57,captured
+TXN-000134,MERCH-07,Blake and Sons,4347.49,SGD,visa,LocalProcessor,2026-02-23 05:07:13,captured
+TXN-000135,MERCH-04,Davis and Sons,3783.43,SGD,gcash,LocalProcessor,2026-02-22 17:30:26,captured
+TXN-000136,MERCH-04,Davis and Sons,4638.73,PHP,bank_transfer,GlobalPay,2026-02-22 15:13:15,captured
+TXN-000137,MERCH-08,"Henderson, Ramirez and Lewis",3046.31,USD,visa,LocalProcessor,2026-02-17 19:24:02,captured
+TXN-000138,MERCH-05,"Guzman, Hoffman and Baldwin",2042.91,SGD,visa,LocalProcessor,2026-02-17 10:53:50,captured
+TXN-000139,MERCH-02,Doyle Ltd,4161.56,PHP,visa,LocalProcessor,2026-02-24 02:19:28,captured
+TXN-000140,MERCH-05,"Guzman, Hoffman and Baldwin",4174.45,SGD,gcash,AsiaPay,2026-02-23 11:05:15,captured
+TXN-000141,MERCH-09,Garcia-James,4609.73,USD,grab_pay,GlobalPay,2026-02-24 08:04:17,captured
+TXN-000142,MERCH-03,"Mcclain, Miller and Henderson",1702.68,USD,gcash,AsiaPay,2026-02-24 07:46:42,captured
+TXN-000143,MERCH-01,"Rodriguez, Figueroa and Sanchez",2901.72,PHP,gcash,LocalProcessor,2026-02-23 21:14:09,captured
+TXN-000144,MERCH-08,"Henderson, Ramirez and Lewis",1665.54,SGD,grab_pay,AsiaPay,2026-02-25 04:34:14,captured
+TXN-000145,MERCH-06,"Gardner, Robinson and Lawrence",1917.94,USD,mastercard,LocalProcessor,2026-02-21 23:17:36,refunded
+TXN-000146,MERCH-12,Dudley Group,4942.13,PHP,grab_pay,AsiaPay,2026-02-15 16:36:26,captured
+TXN-000147,MERCH-01,"Rodriguez, Figueroa and Sanchez",1663.31,USD,bank_transfer,LocalProcessor,2026-02-14 10:27:58,captured
+TXN-000148,MERCH-08,"Henderson, Ramirez and Lewis",81.66,USD,bank_transfer,AsiaPay,2026-02-15 11:58:34,captured
+TXN-000149,MERCH-11,Blair PLC,3908.72,USD,visa,AsiaPay,2026-02-18 10:23:12,captured
+TXN-000150,MERCH-12,Dudley Group,4262.44,PHP,visa,AsiaPay,2026-02-24 22:51:26,captured
+TXN-000151,MERCH-06,"Gardner, Robinson and Lawrence",184.32,SGD,grab_pay,LocalProcessor,2026-02-13 15:51:27,captured
+TXN-000152,MERCH-11,Blair PLC,456.44,PHP,mastercard,LocalProcessor,2026-02-14 09:20:49,captured
+TXN-000153,MERCH-12,Dudley Group,3471.54,USD,grab_pay,GlobalPay,2026-02-12 16:51:45,refunded
+TXN-000154,MERCH-01,"Rodriguez, Figueroa and Sanchez",2156.28,PHP,gcash,AsiaPay,2026-02-17 22:15:18,captured
+TXN-000155,MERCH-10,Abbott-Munoz,879.47,SGD,mastercard,GlobalPay,2026-02-21 06:50:52,captured
+TXN-000156,MERCH-04,Davis and Sons,1164.78,PHP,bank_transfer,GlobalPay,2026-02-18 03:57:08,captured
+TXN-000157,MERCH-11,Blair PLC,3389.67,USD,grab_pay,AsiaPay,2026-02-15 20:01:37,refunded
+TXN-000158,MERCH-06,"Gardner, Robinson and Lawrence",4810.34,SGD,gcash,LocalProcessor,2026-02-18 01:41:32,captured
+TXN-000159,MERCH-05,"Guzman, Hoffman and Baldwin",537.73,USD,grab_pay,AsiaPay,2026-02-21 06:09:37,captured
+TXN-000160,MERCH-10,Abbott-Munoz,4889.83,PHP,gcash,GlobalPay,2026-02-21 14:34:23,captured
+TXN-000161,MERCH-10,Abbott-Munoz,3727.13,SGD,visa,LocalProcessor,2026-02-18 22:43:11,captured
+TXN-000162,MERCH-04,Davis and Sons,3184.91,SGD,gcash,GlobalPay,2026-02-18 02:00:01,captured
+TXN-000163,MERCH-12,Dudley Group,490.33,SGD,mastercard,LocalProcessor,2026-02-12 22:57:54,captured
+TXN-000164,MERCH-08,"Henderson, Ramirez and Lewis",3663.14,USD,bank_transfer,AsiaPay,2026-02-14 04:30:22,captured
+TXN-000165,MERCH-06,"Gardner, Robinson and Lawrence",1007.97,SGD,grab_pay,GlobalPay,2026-02-25 02:13:39,captured
+TXN-000166,MERCH-06,"Gardner, Robinson and Lawrence",4153.21,SGD,bank_transfer,AsiaPay,2026-02-18 05:41:44,captured
+TXN-000167,MERCH-08,"Henderson, Ramirez and Lewis",2344.32,PHP,gcash,GlobalPay,2026-02-13 19:51:53,captured
+TXN-000168,MERCH-04,Davis and Sons,1832.05,SGD,grab_pay,LocalProcessor,2026-02-21 13:51:21,refunded
+TXN-000169,MERCH-09,Garcia-James,3365.78,USD,grab_pay,AsiaPay,2026-02-18 08:43:11,captured
+TXN-000170,MERCH-11,Blair PLC,1172.94,PHP,visa,LocalProcessor,2026-02-12 14:34:39,captured
+TXN-000171,MERCH-09,Garcia-James,3240.02,PHP,bank_transfer,GlobalPay,2026-02-23 06:27:18,captured
+TXN-000172,MERCH-05,"Guzman, Hoffman and Baldwin",703.19,SGD,grab_pay,GlobalPay,2026-02-12 21:40:38,captured
+TXN-000173,MERCH-08,"Henderson, Ramirez and Lewis",4436.86,USD,visa,GlobalPay,2026-02-15 07:01:47,captured
+TXN-000174,MERCH-06,"Gardner, Robinson and Lawrence",2938.77,SGD,bank_transfer,AsiaPay,2026-02-15 18:00:57,captured
+TXN-000175,MERCH-11,Blair PLC,2043.54,USD,grab_pay,LocalProcessor,2026-02-18 18:57:36,refunded
+TXN-000176,MERCH-06,"Gardner, Robinson and Lawrence",4753.02,USD,grab_pay,AsiaPay,2026-02-20 19:16:46,refunded
+TXN-000177,MERCH-11,Blair PLC,1796.58,PHP,bank_transfer,LocalProcessor,2026-02-21 15:55:58,captured
+TXN-000178,MERCH-02,Doyle Ltd,1064.47,PHP,visa,LocalProcessor,2026-02-12 12:26:28,refunded
+TXN-000179,MERCH-06,"Gardner, Robinson and Lawrence",1030.0,USD,mastercard,LocalProcessor,2026-02-25 10:50:56,captured
+TXN-000180,MERCH-04,Davis and Sons,3944.28,USD,gcash,GlobalPay,2026-02-12 01:39:05,captured
+TXN-000181,MERCH-03,"Mcclain, Miller and Henderson",3993.58,USD,bank_transfer,AsiaPay,2026-02-14 16:02:11,captured
+TXN-000182,MERCH-01,"Rodriguez, Figueroa and Sanchez",3950.97,USD,visa,AsiaPay,2026-02-17 18:36:17,captured
+TXN-000183,MERCH-01,"Rodriguez, Figueroa and Sanchez",638.16,USD,gcash,GlobalPay,2026-02-22 05:13:37,captured
+TXN-000184,MERCH-12,Dudley Group,3891.2,USD,grab_pay,AsiaPay,2026-02-24 10:58:57,captured
+TXN-000185,MERCH-08,"Henderson, Ramirez and Lewis",221.61,SGD,mastercard,LocalProcessor,2026-02-24 15:46:01,captured
+TXN-000186,MERCH-11,Blair PLC,4237.26,USD,visa,AsiaPay,2026-02-22 08:19:19,captured
+TXN-000187,MERCH-08,"Henderson, Ramirez and Lewis",4496.84,SGD,grab_pay,GlobalPay,2026-02-19 19:38:36,captured
+TXN-000188,MERCH-02,Doyle Ltd,3167.22,USD,gcash,LocalProcessor,2026-02-25 07:26:25,captured
+TXN-000189,MERCH-07,Blake and Sons,2271.31,SGD,bank_transfer,AsiaPay,2026-02-22 10:36:32,refunded
+TXN-000190,MERCH-12,Dudley Group,4328.13,USD,bank_transfer,LocalProcessor,2026-02-22 10:32:01,captured
+TXN-000191,MERCH-04,Davis and Sons,1996.66,PHP,gcash,AsiaPay,2026-02-14 07:23:28,captured
+TXN-000192,MERCH-06,"Gardner, Robinson and Lawrence",4768.19,SGD,gcash,AsiaPay,2026-02-23 12:16:50,refunded
+TXN-000193,MERCH-02,Doyle Ltd,3724.22,USD,grab_pay,GlobalPay,2026-02-21 01:04:56,captured
+TXN-000194,MERCH-09,Garcia-James,2810.61,USD,bank_transfer,LocalProcessor,2026-02-14 23:12:16,captured
+TXN-000195,MERCH-11,Blair PLC,3004.05,PHP,visa,AsiaPay,2026-02-20 12:50:54,captured
+TXN-000196,MERCH-09,Garcia-James,2413.54,USD,mastercard,LocalProcessor,2026-02-14 15:02:29,captured
+TXN-000197,MERCH-09,Garcia-James,2872.63,PHP,visa,AsiaPay,2026-02-22 09:58:32,captured
+TXN-000198,MERCH-10,Abbott-Munoz,3046.93,SGD,bank_transfer,GlobalPay,2026-02-18 11:47:57,refunded
+TXN-000199,MERCH-05,"Guzman, Hoffman and Baldwin",1758.36,SGD,gcash,AsiaPay,2026-02-16 09:40:34,captured
+TXN-000200,MERCH-10,Abbott-Munoz,713.66,SGD,grab_pay,GlobalPay,2026-02-12 17:51:31,refunded
+TXN-000201,MERCH-09,Garcia-James,2270.96,USD,grab_pay,AsiaPay,2026-02-15 19:41:50,captured
+TXN-000202,MERCH-12,Dudley Group,429.36,PHP,bank_transfer,LocalProcessor,2026-02-13 06:38:47,captured
+TXN-000203,MERCH-10,Abbott-Munoz,2218.35,USD,visa,AsiaPay,2026-02-22 07:00:22,captured
+TXN-000204,MERCH-08,"Henderson, Ramirez and Lewis",3775.94,PHP,gcash,GlobalPay,2026-02-14 18:18:11,captured
+TXN-000205,MERCH-02,Doyle Ltd,2637.04,PHP,bank_transfer,AsiaPay,2026-02-19 11:40:01,refunded
+TXN-000206,MERCH-07,Blake and Sons,1026.09,SGD,visa,GlobalPay,2026-02-17 03:03:08,captured
+TXN-000207,MERCH-05,"Guzman, Hoffman and Baldwin",43.61,PHP,gcash,GlobalPay,2026-02-22 10:52:28,captured
+TXN-000208,MERCH-07,Blake and Sons,2795.82,SGD,mastercard,LocalProcessor,2026-02-20 14:19:01,refunded
+TXN-000209,MERCH-12,Dudley Group,2301.47,USD,grab_pay,GlobalPay,2026-02-13 21:21:28,captured
+TXN-000210,MERCH-10,Abbott-Munoz,3548.95,PHP,bank_transfer,AsiaPay,2026-02-22 03:19:26,captured
+TXN-000211,MERCH-07,Blake and Sons,4007.6,USD,gcash,GlobalPay,2026-02-23 04:01:32,captured
+TXN-000212,MERCH-06,"Gardner, Robinson and Lawrence",1220.37,USD,grab_pay,GlobalPay,2026-02-21 17:16:43,captured
+TXN-000213,MERCH-07,Blake and Sons,1668.68,PHP,gcash,GlobalPay,2026-02-16 01:56:38,refunded
+TXN-000214,MERCH-11,Blair PLC,973.55,USD,bank_transfer,LocalProcessor,2026-02-20 11:31:32,captured
+TXN-000215,MERCH-11,Blair PLC,736.49,USD,mastercard,GlobalPay,2026-02-16 18:55:07,captured
+TXN-000216,MERCH-03,"Mcclain, Miller and Henderson",4756.7,SGD,visa,GlobalPay,2026-02-23 23:50:37,captured
+TXN-000217,MERCH-10,Abbott-Munoz,4621.15,SGD,grab_pay,LocalProcessor,2026-02-25 16:50:24,captured
+TXN-000218,MERCH-10,Abbott-Munoz,2201.62,PHP,gcash,GlobalPay,2026-02-23 09:09:57,captured
+TXN-000219,MERCH-05,"Guzman, Hoffman and Baldwin",1762.95,PHP,bank_transfer,GlobalPay,2026-02-13 19:13:08,captured
+TXN-000220,MERCH-08,"Henderson, Ramirez and Lewis",4159.32,USD,visa,AsiaPay,2026-02-13 20:41:55,captured
+TXN-000221,MERCH-02,Doyle Ltd,1925.49,SGD,bank_transfer,LocalProcessor,2026-02-25 10:54:44,captured
+TXN-000222,MERCH-12,Dudley Group,3260.93,USD,grab_pay,LocalProcessor,2026-02-19 19:18:09,captured
+TXN-000223,MERCH-09,Garcia-James,521.99,USD,visa,AsiaPay,2026-02-20 08:04:00,captured
+TXN-000224,MERCH-02,Doyle Ltd,1242.48,SGD,mastercard,GlobalPay,2026-02-22 15:00:44,captured
+TXN-000225,MERCH-09,Garcia-James,1822.67,SGD,bank_transfer,GlobalPay,2026-02-18 20:47:49,captured
+TXN-000226,MERCH-06,"Gardner, Robinson and Lawrence",3947.19,SGD,bank_transfer,GlobalPay,2026-02-20 02:56:49,refunded
+TXN-000227,MERCH-02,Doyle Ltd,1263.72,SGD,grab_pay,AsiaPay,2026-02-15 15:35:54,captured
+TXN-000228,MERCH-10,Abbott-Munoz,1554.61,SGD,mastercard,AsiaPay,2026-02-21 12:19:54,captured
+TXN-000229,MERCH-12,Dudley Group,1886.51,USD,gcash,LocalProcessor,2026-02-19 23:21:04,captured
+TXN-000230,MERCH-11,Blair PLC,3231.89,SGD,bank_transfer,GlobalPay,2026-02-22 06:39:06,captured
+TXN-000231,MERCH-01,"Rodriguez, Figueroa and Sanchez",4756.09,PHP,gcash,GlobalPay,2026-02-20 07:04:23,captured
+TXN-000232,MERCH-08,"Henderson, Ramirez and Lewis",778.95,USD,mastercard,GlobalPay,2026-02-19 04:18:39,captured
+TXN-000233,MERCH-02,Doyle Ltd,4418.99,SGD,bank_transfer,LocalProcessor,2026-02-12 21:59:21,captured
+TXN-000234,MERCH-10,Abbott-Munoz,775.49,USD,bank_transfer,AsiaPay,2026-02-16 09:21:00,captured
+TXN-000235,MERCH-10,Abbott-Munoz,2057.24,USD,grab_pay,GlobalPay,2026-02-17 18:22:15,captured
+TXN-000236,MERCH-10,Abbott-Munoz,2672.39,PHP,grab_pay,GlobalPay,2026-02-19 12:16:40,captured
+TXN-000237,MERCH-08,"Henderson, Ramirez and Lewis",4735.92,USD,gcash,LocalProcessor,2026-02-22 16:39:58,captured
+TXN-000238,MERCH-05,"Guzman, Hoffman and Baldwin",2096.21,PHP,bank_transfer,LocalProcessor,2026-02-15 22:24:19,captured
+TXN-000239,MERCH-10,Abbott-Munoz,3207.69,USD,gcash,GlobalPay,2026-02-21 00:14:47,captured
+TXN-000240,MERCH-02,Doyle Ltd,1428.89,SGD,bank_transfer,GlobalPay,2026-02-15 21:23:18,captured
+TXN-000241,MERCH-09,Garcia-James,4732.33,USD,grab_pay,GlobalPay,2026-02-17 09:20:46,captured
+TXN-000242,MERCH-06,"Gardner, Robinson and Lawrence",1985.29,USD,grab_pay,GlobalPay,2026-02-21 01:50:53,captured
+TXN-000243,MERCH-02,Doyle Ltd,1596.83,PHP,mastercard,GlobalPay,2026-02-14 09:43:11,captured
+TXN-000244,MERCH-11,Blair PLC,196.32,PHP,mastercard,GlobalPay,2026-02-23 11:13:28,captured
+TXN-000245,MERCH-03,"Mcclain, Miller and Henderson",3078.66,SGD,grab_pay,AsiaPay,2026-02-13 22:09:07,refunded
+TXN-000246,MERCH-04,Davis and Sons,3046.36,USD,bank_transfer,LocalProcessor,2026-02-22 06:33:48,captured
+TXN-000247,MERCH-05,"Guzman, Hoffman and Baldwin",243.51,USD,gcash,GlobalPay,2026-02-22 04:33:56,captured
+TXN-000248,MERCH-10,Abbott-Munoz,4184.26,PHP,visa,GlobalPay,2026-02-24 03:10:16,captured
+TXN-000249,MERCH-01,"Rodriguez, Figueroa and Sanchez",1213.48,SGD,bank_transfer,LocalProcessor,2026-02-15 11:38:21,captured
+TXN-000250,MERCH-01,"Rodriguez, Figueroa and Sanchez",2855.47,SGD,gcash,GlobalPay,2026-02-16 13:07:04,captured
+TXN-000251,MERCH-02,Doyle Ltd,4767.25,SGD,gcash,GlobalPay,2026-02-25 04:57:01,captured
+TXN-000252,MERCH-09,Garcia-James,4367.29,SGD,visa,AsiaPay,2026-02-13 01:21:37,captured
+TXN-000253,MERCH-06,"Gardner, Robinson and Lawrence",3943.66,PHP,visa,AsiaPay,2026-02-20 08:51:42,captured
+TXN-000254,MERCH-11,Blair PLC,3677.26,SGD,visa,LocalProcessor,2026-02-20 01:42:21,captured
+TXN-000255,MERCH-06,"Gardner, Robinson and Lawrence",879.57,SGD,gcash,LocalProcessor,2026-02-23 06:39:43,captured
+TXN-000256,MERCH-08,"Henderson, Ramirez and Lewis",320.19,SGD,mastercard,GlobalPay,2026-02-23 02:37:02,refunded
+TXN-000257,MERCH-04,Davis and Sons,1581.4,USD,mastercard,GlobalPay,2026-02-19 12:37:55,captured
+TXN-000258,MERCH-09,Garcia-James,3767.69,PHP,gcash,GlobalPay,2026-02-16 15:19:31,captured
+TXN-000259,MERCH-01,"Rodriguez, Figueroa and Sanchez",626.75,SGD,gcash,AsiaPay,2026-02-20 22:23:11,captured
+TXN-000260,MERCH-07,Blake and Sons,1698.49,SGD,grab_pay,AsiaPay,2026-02-16 12:49:43,captured
+TXN-000261,MERCH-08,"Henderson, Ramirez and Lewis",4006.73,PHP,bank_transfer,AsiaPay,2026-02-22 07:17:19,refunded
+TXN-000262,MERCH-10,Abbott-Munoz,1609.45,USD,bank_transfer,AsiaPay,2026-02-13 22:38:35,captured
+TXN-000263,MERCH-05,"Guzman, Hoffman and Baldwin",3589.73,PHP,grab_pay,LocalProcessor,2026-02-16 01:04:38,captured
+TXN-000264,MERCH-06,"Gardner, Robinson and Lawrence",4350.84,PHP,visa,LocalProcessor,2026-02-20 13:22:49,captured
+TXN-000265,MERCH-07,Blake and Sons,3357.56,PHP,visa,GlobalPay,2026-02-21 20:38:03,captured
+TXN-000266,MERCH-12,Dudley Group,718.18,SGD,mastercard,GlobalPay,2026-02-22 15:15:14,refunded
+TXN-000267,MERCH-02,Doyle Ltd,1917.36,USD,gcash,AsiaPay,2026-02-25 18:26:37,refunded
+TXN-000268,MERCH-03,"Mcclain, Miller and Henderson",1863.21,SGD,grab_pay,AsiaPay,2026-02-13 20:47:19,captured
+TXN-000269,MERCH-09,Garcia-James,3249.56,PHP,grab_pay,AsiaPay,2026-02-18 01:24:32,captured
+TXN-000270,MERCH-01,"Rodriguez, Figueroa and Sanchez",2591.14,SGD,mastercard,AsiaPay,2026-02-25 15:11:52,captured
+TXN-000271,MERCH-05,"Guzman, Hoffman and Baldwin",4981.84,SGD,grab_pay,GlobalPay,2026-02-18 22:21:37,captured
+TXN-000272,MERCH-08,"Henderson, Ramirez and Lewis",4264.87,USD,visa,GlobalPay,2026-02-22 23:20:01,captured
+TXN-000273,MERCH-12,Dudley Group,4837.97,PHP,visa,LocalProcessor,2026-02-19 18:10:23,captured
+TXN-000274,MERCH-12,Dudley Group,1455.36,USD,bank_transfer,LocalProcessor,2026-02-19 06:44:13,captured
+TXN-000275,MERCH-12,Dudley Group,2546.23,SGD,mastercard,AsiaPay,2026-02-14 22:41:54,captured
+TXN-000276,MERCH-03,"Mcclain, Miller and Henderson",1807.68,USD,grab_pay,GlobalPay,2026-02-25 21:22:31,captured
+TXN-000277,MERCH-09,Garcia-James,333.41,USD,bank_transfer,GlobalPay,2026-02-21 15:56:40,captured
+TXN-000278,MERCH-12,Dudley Group,3846.98,PHP,bank_transfer,AsiaPay,2026-02-25 22:54:12,refunded
+TXN-000279,MERCH-06,"Gardner, Robinson and Lawrence",2331.84,SGD,visa,AsiaPay,2026-02-24 13:23:01,captured
+TXN-000280,MERCH-09,Garcia-James,3840.07,SGD,bank_transfer,GlobalPay,2026-02-15 03:10:00,captured
+TXN-000281,MERCH-01,"Rodriguez, Figueroa and Sanchez",1524.1,USD,bank_transfer,GlobalPay,2026-02-15 22:21:08,captured
+TXN-000282,MERCH-12,Dudley Group,4475.15,USD,gcash,LocalProcessor,2026-02-13 21:56:20,captured
+TXN-000283,MERCH-11,Blair PLC,3126.99,SGD,gcash,GlobalPay,2026-02-24 22:46:23,refunded
+TXN-000284,MERCH-11,Blair PLC,775.2,USD,bank_transfer,LocalProcessor,2026-02-20 04:40:38,captured
+TXN-000285,MERCH-10,Abbott-Munoz,232.08,USD,visa,GlobalPay,2026-02-25 23:59:35,captured
+TXN-000286,MERCH-04,Davis and Sons,3196.76,SGD,grab_pay,LocalProcessor,2026-02-24 02:07:40,captured
+TXN-000287,MERCH-09,Garcia-James,1228.17,PHP,gcash,AsiaPay,2026-02-21 20:33:56,captured
+TXN-000288,MERCH-02,Doyle Ltd,2200.83,SGD,visa,GlobalPay,2026-02-23 18:05:47,captured
+TXN-000289,MERCH-06,"Gardner, Robinson and Lawrence",4308.12,SGD,mastercard,AsiaPay,2026-02-19 18:00:54,captured
+TXN-000290,MERCH-06,"Gardner, Robinson and Lawrence",2577.33,PHP,mastercard,AsiaPay,2026-02-14 13:51:22,captured
+TXN-000291,MERCH-08,"Henderson, Ramirez and Lewis",1243.35,USD,gcash,AsiaPay,2026-02-14 08:23:47,refunded
+TXN-000292,MERCH-07,Blake and Sons,4813.62,SGD,grab_pay,GlobalPay,2026-02-15 21:01:53,captured
+TXN-000293,MERCH-10,Abbott-Munoz,3816.79,SGD,gcash,GlobalPay,2026-02-24 02:15:37,captured
+TXN-000294,MERCH-08,"Henderson, Ramirez and Lewis",120.77,PHP,gcash,AsiaPay,2026-02-21 13:04:47,captured
+TXN-000295,MERCH-04,Davis and Sons,248.05,USD,bank_transfer,AsiaPay,2026-02-18 19:54:06,captured
+TXN-000296,MERCH-11,Blair PLC,2685.77,SGD,grab_pay,AsiaPay,2026-02-14 14:37:16,captured
+TXN-000297,MERCH-05,"Guzman, Hoffman and Baldwin",1832.86,SGD,gcash,AsiaPay,2026-02-21 17:21:19,refunded
+TXN-000298,MERCH-09,Garcia-James,1446.57,USD,gcash,LocalProcessor,2026-02-21 09:03:51,captured
+TXN-000299,MERCH-09,Garcia-James,3057.16,PHP,bank_transfer,LocalProcessor,2026-02-15 02:57:05,captured
+TXN-000300,MERCH-07,Blake and Sons,4695.05,PHP,gcash,LocalProcessor,2026-02-15 12:02:29,captured
